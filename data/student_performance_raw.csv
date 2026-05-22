@@ -1,0 +1,501 @@
+Student_ID,Gender,Age,City,City_Tier,College_Tier,Branch,CGPA,Backlogs,Python_Skill,SQL_Skill,Excel_Skill,Internship,Projects_Count,Placement_Status,Salary_LPA
+STU0001,Male,24,Mumbai,Tier 1,Tier 2 (State Govt.),Civil Engineering,7.71,0,Beginner,Beginner,Advanced,Yes,3,Placed,12.46
+STU0002,Male,24,Guwahati,Tier 3,Tier 1 (IIT/NIT/IIIT),Civil Engineering,7.38,0,Beginner,Beginner,Intermediate,Yes,2,Placed,14.73
+STU0003,Male,21,Chandigarh,Tier 2,Tier 1 (IIT/NIT/IIIT),Information Technology,6.98,0,Advanced,Intermediate,Intermediate,Yes,3,Placed,8.15
+STU0004,Male,21,Hyderabad,Tier 1,Tier 3 (Private),Mechanical Engineering,5.72,0,Intermediate,Beginner,Beginner,No,1,Placed,6.28
+STU0005,Male,21,Kochi,Tier 2,Tier 2 (State Govt.),Biotechnology,6.75,1,Beginner,Intermediate,Intermediate,Yes,2,Not Placed,0.0
+STU0006,Female,24,Delhi,Tier 1,Tier 1 (IIT/NIT/IIIT),Electronics & Comm.,8.15,1,Intermediate,Advanced,Beginner,No,2,Placed,15.76
+STU0007,Male,21,Coimbatore,Tier 2,Tier 3 (Private),Biotechnology,6.11,3,Beginner,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0008,Male,23,Dehradun,Tier 3,Tier 3 (Private),Mechanical Engineering,5.62,0,Intermediate,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0009,Female,21,Mumbai,Tier 1,Tier 2 (State Govt.),Civil Engineering,7.67,0,Beginner,Advanced,Advanced,Yes,2,Placed,4.11
+STU0010,Female,22,Delhi,Tier 1,Tier 2 (State Govt.),Information Technology,5.68,4,Advanced,Beginner,Advanced,No,3,Placed,12.49
+STU0011,Male,22,Hyderabad,Tier 1,Tier 2 (State Govt.),Electronics & Comm.,7.37,0,Beginner,Beginner,Beginner,No,2,Placed,7.77
+STU0012,Female,21,Bangalore,Tier 1,Tier 3 (Private),Mechanical Engineering,4.0,3,Intermediate,Beginner,Beginner,Yes,1,Not Placed,0.0
+STU0013,Male,24,Bhopal,Tier 2,Tier 3 (Private),AI & ML,7.15,2,Advanced,Intermediate,Advanced,No,4,Not Placed,0.0
+STU0014,Female,22,Hyderabad,Tier 1,Tier 1 (IIT/NIT/IIIT),Chemical Engineering,8.84,0,Beginner,Beginner,Advanced,Yes,4,Placed,2.0
+STU0015,Male,21,Mysuru,Tier 3,Tier 3 (Private),Information Technology,6.95,0,Advanced,Intermediate,Intermediate,Yes,5,Placed,2.0
+STU0016,Male,21,Mangalore,Tier 3,Tier 2 (State Govt.),Electronics & Comm.,6.97,1,Intermediate,Beginner,Intermediate,Yes,3,Placed,6.32
+STU0017,Female,21,Chennai,Tier 1,Tier 3 (Private),Mechanical Engineering,4.98,5,Intermediate,Beginner,Advanced,No,1,Not Placed,0.0
+STU0018,Male,22,Varanasi,Tier 3,Tier 3 (Private),Information Technology,7.26,0,Advanced,Intermediate,Beginner,Yes,3,Placed,9.63
+STU0019,Male,22,Bhopal,Tier 2,Tier 3 (Private),Computer Science,7.34,0,Advanced,Intermediate,Advanced,Yes,2,Placed,2.69
+STU0020,Female,23,Varanasi,Tier 3,Tier 3 (Private),Electronics & Comm.,7.56,2,Intermediate,Intermediate,Intermediate,No,1,Not Placed,0.0
+STU0021,Female,24,Coimbatore,Tier 2,Tier 3 (Private),Computer Science,4.9,4,Intermediate,Intermediate,Advanced,No,3,Not Placed,0.0
+STU0022,Female,23,Delhi,Tier 1,Tier 2 (State Govt.),Civil Engineering,6.25,0,Advanced,Intermediate,Beginner,No,1,Not Placed,0.0
+STU0023,Male,22,Chennai,Tier 1,Tier 3 (Private),Data Science,6.8,0,Intermediate,Intermediate,Intermediate,Yes,4,Placed,3.84
+STU0024,Female,22,Chennai,Tier 1,Tier 3 (Private),Data Science,5.03,3,Advanced,Advanced,Beginner,No,2,Placed,3.42
+STU0025,Female,22,Nagpur,Tier 2,Tier 3 (Private),Chemical Engineering,5.44,4,Intermediate,Intermediate,Intermediate,No,1,Placed,3.52
+STU0026,Male,23,Mumbai,Tier 1,Tier 3 (Private),Electronics & Comm.,10.0,0,Beginner,Intermediate,Beginner,No,4,Placed,5.83
+STU0027,Female,24,Mumbai,Tier 1,Tier 3 (Private),Electronics & Comm.,7.46,2,Beginner,Intermediate,Advanced,No,2,Placed,5.47
+STU0028,Female,22,Delhi,Tier 1,Tier 3 (Private),Mechanical Engineering,4.88,4,Beginner,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0029,Male,22,Nagpur,Tier 2,Tier 2 (State Govt.),Electrical Engineering,7.39,1,Intermediate,Intermediate,Intermediate,No,3,Placed,7.77
+STU0030,Female,23,Nagpur,Tier 2,Tier 3 (Private),Information Technology,6.53,1,Advanced,Advanced,Advanced,Yes,5,Placed,7.15
+STU0031,Male,21,Ahmedabad,Tier 2,Tier 2 (State Govt.),AI & ML,6.47,2,Advanced,Intermediate,Intermediate,No,1,Placed,8.04
+STU0032,Male,23,Pune,Tier 1,Tier 3 (Private),Information Technology,5.34,2,Advanced,Intermediate,Intermediate,Yes,1,Placed,4.79
+STU0033,Male,22,Bhopal,Tier 2,Tier 2 (State Govt.),Computer Science,8.5,1,Advanced,Intermediate,Advanced,No,3,Placed,12.03
+STU0034,Male,21,Hyderabad,Tier 1,Tier 3 (Private),Computer Science,5.5,0,Intermediate,Intermediate,Intermediate,Yes,4,Placed,10.15
+STU0035,Male,24,Nagpur,Tier 2,Tier 2 (State Govt.),AI & ML,7.42,1,Intermediate,Intermediate,Intermediate,No,3,Not Placed,0.0
+STU0036,Male,21,Delhi,Tier 1,Tier 2 (State Govt.),Information Technology,8.82,0,Advanced,Advanced,Intermediate,Yes,4,Placed,8.71
+STU0037,Male,22,Ahmedabad,Tier 2,Tier 3 (Private),Chemical Engineering,4.88,4,Beginner,Beginner,Advanced,Yes,2,Not Placed,0.0
+STU0038,Female,22,Raipur,Tier 3,Tier 2 (State Govt.),Electronics & Comm.,6.78,1,Advanced,Intermediate,Intermediate,Yes,3,Placed,7.1
+STU0039,Male,24,Chennai,Tier 1,Tier 2 (State Govt.),Electrical Engineering,7.48,2,Beginner,Beginner,Beginner,No,1,Placed,6.62
+STU0040,Male,22,Nagpur,Tier 2,Tier 1 (IIT/NIT/IIIT),Data Science,7.61,2,Beginner,Advanced,Intermediate,No,2,Placed,12.64
+STU0041,Male,23,Mangalore,Tier 3,Tier 3 (Private),AI & ML,7.56,0,Intermediate,Advanced,Advanced,Yes,4,Placed,6.4
+STU0042,Female,22,Kolkata,Tier 1,Tier 1 (IIT/NIT/IIIT),Information Technology,9.2,0,Intermediate,Advanced,Intermediate,Yes,6,Not Placed,0.0
+STU0043,Male,21,Visakhapatnam,Tier 2,Tier 2 (State Govt.),Information Technology,6.52,2,Beginner,Intermediate,Advanced,Yes,5,Not Placed,0.0
+STU0044,Male,21,Nagpur,Tier 2,Tier 3 (Private),AI & ML,8.07,0,Advanced,Advanced,Beginner,Yes,4,Placed,3.03
+STU0045,Male,23,Indore,Tier 2,Tier 3 (Private),AI & ML,5.43,0,Advanced,Advanced,Beginner,No,1,Placed,4.43
+STU0046,Female,21,Chandigarh,Tier 2,Tier 3 (Private),Mechanical Engineering,7.23,0,Beginner,Advanced,Intermediate,Yes,3,Not Placed,0.0
+STU0047,Female,24,Hyderabad,Tier 1,Tier 3 (Private),Computer Science,7.63,1,Intermediate,Beginner,Advanced,No,3,Placed,4.79
+STU0048,Male,21,Guwahati,Tier 3,Tier 2 (State Govt.),Computer Science,6.99,0,Intermediate,Advanced,Advanced,No,4,Placed,2.58
+STU0049,Female,21,Indore,Tier 2,Tier 3 (Private),Electrical Engineering,5.4,5,Beginner,Advanced,Beginner,No,1,Not Placed,0.0
+STU0050,Female,22,Hyderabad,Tier 1,Tier 2 (State Govt.),Civil Engineering,7.52,1,Intermediate,Intermediate,Intermediate,No,2,Placed,7.09
+STU0051,Male,24,Visakhapatnam,Tier 2,Tier 1 (IIT/NIT/IIIT),Electronics & Comm.,9.77,0,Beginner,Intermediate,Intermediate,Yes,3,Not Placed,0.0
+STU0052,Female,24,Delhi,Tier 1,Tier 2 (State Govt.),AI & ML,6.11,2,Advanced,Intermediate,Advanced,Yes,2,Not Placed,0.0
+STU0053,Female,23,Guwahati,Tier 3,Tier 2 (State Govt.),Data Science,5.55,4,Advanced,Beginner,Beginner,Yes,3,Not Placed,0.0
+STU0054,Female,21,Bhopal,Tier 2,Tier 3 (Private),Civil Engineering,8.88,0,Beginner,Advanced,Advanced,No,4,Placed,2.0
+STU0055,Male,21,Chennai,Tier 1,Tier 3 (Private),Biotechnology,5.33,4,Intermediate,Advanced,Advanced,No,1,Not Placed,0.0
+STU0056,Male,23,Delhi,Tier 1,Tier 3 (Private),Computer Science,6.09,0,Advanced,Advanced,Beginner,Yes,3,Placed,2.0
+STU0057,Male,21,Hyderabad,Tier 1,Tier 3 (Private),Civil Engineering,6.82,1,Intermediate,Advanced,Intermediate,Yes,3,Placed,9.3
+STU0058,Male,21,Dehradun,Tier 3,Tier 1 (IIT/NIT/IIIT),Data Science,9.14,0,Intermediate,Beginner,Intermediate,Yes,5,Placed,23.96
+STU0059,Female,22,Visakhapatnam,Tier 2,Tier 3 (Private),Computer Science,8.45,0,Advanced,Advanced,Advanced,Yes,5,Placed,6.78
+STU0060,Male,22,Kolkata,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,7.79,0,Intermediate,Beginner,Beginner,Yes,1,Placed,17.29
+STU0061,Male,21,Nagpur,Tier 2,Tier 3 (Private),Data Science,5.07,1,Advanced,Intermediate,Intermediate,No,1,Placed,6.32
+STU0062,Male,21,Pune,Tier 1,Tier 3 (Private),Computer Science,5.81,0,Beginner,Beginner,Intermediate,No,2,Not Placed,0.0
+STU0063,Male,22,Hyderabad,Tier 1,Tier 2 (State Govt.),Data Science,6.13,2,Beginner,Advanced,Intermediate,Yes,2,Not Placed,0.0
+STU0064,Female,21,Kolkata,Tier 1,Tier 3 (Private),Data Science,7.61,1,Intermediate,Intermediate,Intermediate,Yes,3,Placed,4.4
+STU0065,Male,23,Jalandhar,Tier 3,Tier 3 (Private),Data Science,7.25,1,Advanced,Beginner,Intermediate,No,3,Placed,5.59
+STU0066,Male,22,Pune,Tier 1,Tier 3 (Private),Chemical Engineering,5.66,0,Advanced,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0067,Female,22,Chennai,Tier 1,Tier 3 (Private),Biotechnology,5.09,0,Intermediate,Intermediate,Advanced,Yes,2,Not Placed,0.0
+STU0068,Male,21,Hyderabad,Tier 1,Tier 3 (Private),Data Science,8.31,0,Intermediate,Advanced,Intermediate,Yes,2,Placed,2.74
+STU0069,Male,21,Hyderabad,Tier 1,Tier 1 (IIT/NIT/IIIT),Biotechnology,7.27,0,Advanced,Beginner,Intermediate,Yes,3,Placed,11.72
+STU0070,Male,22,Jalandhar,Tier 3,Tier 2 (State Govt.),Data Science,6.37,0,Advanced,Advanced,Intermediate,No,2,Placed,9.2
+STU0071,Male,23,Nagpur,Tier 2,Tier 3 (Private),AI & ML,5.77,1,Advanced,Intermediate,Beginner,Yes,2,Not Placed,0.0
+STU0072,Male,21,Jalandhar,Tier 3,Tier 2 (State Govt.),Computer Science,5.9,2,Advanced,Beginner,Intermediate,Yes,1,Placed,5.77
+STU0073,Female,23,Pune,Tier 1,Tier 3 (Private),Chemical Engineering,7.49,1,Beginner,Beginner,Intermediate,No,3,Placed,5.39
+STU0074,Female,21,Chennai,Tier 1,Tier 3 (Private),Mechanical Engineering,5.71,0,Intermediate,Intermediate,Advanced,Yes,1,Not Placed,0.0
+STU0075,Female,21,Coimbatore,Tier 2,Tier 3 (Private),Mechanical Engineering,6.09,3,Intermediate,Intermediate,Intermediate,No,1,Not Placed,0.0
+STU0076,Female,22,Ahmedabad,Tier 2,Tier 2 (State Govt.),Computer Science,6.65,2,Intermediate,Intermediate,Intermediate,Yes,5,Placed,9.0
+STU0077,Male,22,Chennai,Tier 1,Tier 2 (State Govt.),Civil Engineering,6.76,2,Intermediate,Beginner,Advanced,No,2,Placed,4.19
+STU0078,Female,22,Bangalore,Tier 1,Tier 2 (State Govt.),Electronics & Comm.,6.56,1,Advanced,Advanced,Beginner,No,2,Placed,10.36
+STU0079,Male,22,Bhopal,Tier 2,Tier 2 (State Govt.),Data Science,6.06,3,Advanced,Intermediate,Advanced,No,1,Placed,11.95
+STU0080,Male,21,Jaipur,Tier 2,Tier 3 (Private),Electronics & Comm.,5.92,3,Intermediate,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0081,Male,21,Hyderabad,Tier 1,Tier 2 (State Govt.),Electrical Engineering,5.84,4,Intermediate,Intermediate,Intermediate,No,1,Not Placed,0.0
+STU0082,Female,21,Delhi,Tier 1,Tier 3 (Private),Computer Science,5.83,2,Advanced,Advanced,Beginner,No,3,Placed,5.98
+STU0083,Female,24,Visakhapatnam,Tier 2,Tier 3 (Private),Biotechnology,7.44,1,Beginner,Intermediate,Advanced,Yes,3,Placed,2.56
+STU0084,Female,23,Hyderabad,Tier 1,Tier 2 (State Govt.),Computer Science,6.86,0,Advanced,Advanced,Intermediate,No,3,Placed,7.99
+STU0085,Female,21,Bhopal,Tier 2,Tier 2 (State Govt.),Electrical Engineering,6.53,0,Intermediate,Intermediate,Advanced,No,2,Placed,9.18
+STU0086,Male,21,Ahmedabad,Tier 2,Tier 1 (IIT/NIT/IIIT),Information Technology,7.06,0,Intermediate,Intermediate,Intermediate,No,4,Placed,18.51
+STU0087,Male,21,Kolkata,Tier 1,Tier 2 (State Govt.),Computer Science,4.97,5,Intermediate,Advanced,Beginner,No,2,Not Placed,0.0
+STU0088,Male,24,Chennai,Tier 1,Tier 3 (Private),Computer Science,9.85,0,Advanced,Intermediate,Advanced,Yes,2,Placed,8.37
+STU0089,Male,22,Varanasi,Tier 3,Tier 3 (Private),Civil Engineering,8.31,0,Beginner,Intermediate,Beginner,No,2,Not Placed,0.0
+STU0090,Female,24,Coimbatore,Tier 2,Tier 3 (Private),Mechanical Engineering,4.0,3,Beginner,Intermediate,Intermediate,No,1,Not Placed,0.0
+STU0091,Male,21,Coimbatore,Tier 2,Tier 2 (State Govt.),Data Science,8.03,0,Intermediate,Intermediate,Intermediate,Yes,3,Placed,13.93
+STU0092,Male,22,Visakhapatnam,Tier 2,Tier 3 (Private),Civil Engineering,6.04,1,Intermediate,Advanced,Advanced,No,1,Placed,3.59
+STU0093,Male,22,Chennai,Tier 1,Tier 2 (State Govt.),Computer Science,6.28,4,Beginner,Beginner,Beginner,Yes,1,Not Placed,0.0
+STU0094,Male,22,Hyderabad,Tier 1,Tier 3 (Private),Computer Science,5.28,4,Advanced,Intermediate,Intermediate,No,2,Placed,2.0
+STU0095,Male,22,Nagpur,Tier 2,Tier 2 (State Govt.),Electrical Engineering,7.67,1,Intermediate,Beginner,Advanced,Yes,3,Placed,6.82
+STU0096,Female,23,Indore,Tier 2,Tier 3 (Private),Data Science,7.93,0,Beginner,Intermediate,Intermediate,No,3,Placed,5.43
+STU0097,Female,22,Mumbai,Tier 1,Tier 2 (State Govt.),Electronics & Comm.,6.8,0,Beginner,Beginner,Advanced,No,1,Not Placed,0.0
+STU0098,Male,21,Kolkata,Tier 1,Tier 3 (Private),AI & ML,9.11,0,Intermediate,Beginner,Beginner,Yes,7,Placed,9.99
+STU0099,Male,22,Hyderabad,Tier 1,Tier 2 (State Govt.),Information Technology,4.98,4,Beginner,Intermediate,Advanced,Yes,2,Placed,3.66
+STU0100,Male,22,Kolkata,Tier 1,Tier 2 (State Govt.),Civil Engineering,5.98,3,Beginner,Intermediate,Intermediate,No,1,Placed,2.88
+STU0101,Female,24,Mumbai,Tier 1,Tier 2 (State Govt.),Civil Engineering,6.06,0,Beginner,Intermediate,Beginner,No,1,Placed,8.53
+STU0102,Male,22,Bangalore,Tier 1,Tier 2 (State Govt.),Civil Engineering,8.26,0,Beginner,Intermediate,Intermediate,Yes,4,Placed,5.9
+STU0103,Male,23,Pune,Tier 1,Tier 3 (Private),Information Technology,7.32,0,Advanced,Intermediate,Beginner,Yes,4,Placed,8.52
+STU0104,Male,21,Chennai,Tier 1,Tier 1 (IIT/NIT/IIIT),Data Science,8.76,0,Advanced,Advanced,Intermediate,Yes,6,Placed,22.5
+STU0105,Male,24,Pune,Tier 1,Tier 3 (Private),AI & ML,7.06,0,Advanced,Advanced,Beginner,No,3,Placed,6.55
+STU0106,Female,24,Mysuru,Tier 3,Tier 2 (State Govt.),Chemical Engineering,6.96,2,Intermediate,Beginner,Advanced,Yes,2,Placed,7.63
+STU0107,Male,21,Ahmedabad,Tier 2,Tier 3 (Private),Computer Science,6.79,0,Advanced,Beginner,Intermediate,Yes,4,Placed,4.47
+STU0108,Male,23,Bangalore,Tier 1,Tier 3 (Private),Chemical Engineering,4.75,1,Advanced,Beginner,Advanced,No,1,Placed,6.0
+STU0109,Male,24,Jalandhar,Tier 3,Tier 1 (IIT/NIT/IIIT),Biotechnology,8.9,0,Beginner,Intermediate,Advanced,Yes,5,Placed,10.55
+STU0110,Male,22,Jalandhar,Tier 3,Tier 2 (State Govt.),Civil Engineering,6.04,0,Beginner,Beginner,Intermediate,No,1,Placed,7.19
+STU0111,Male,21,Bhopal,Tier 2,Tier 1 (IIT/NIT/IIIT),Civil Engineering,6.06,2,Beginner,Advanced,Advanced,No,1,Not Placed,0.0
+STU0112,Male,22,Delhi,Tier 1,Tier 3 (Private),Mechanical Engineering,4.93,6,Advanced,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0113,Male,24,Kolkata,Tier 1,Tier 3 (Private),Electrical Engineering,8.02,0,Beginner,Beginner,Intermediate,Yes,3,Placed,9.63
+STU0114,Male,21,Delhi,Tier 1,Tier 3 (Private),Biotechnology,6.01,3,Intermediate,Beginner,Advanced,No,1,Not Placed,0.0
+STU0115,Male,21,Jaipur,Tier 2,Tier 3 (Private),Civil Engineering,4.97,4,Intermediate,Intermediate,Beginner,No,1,Not Placed,0.0
+STU0116,Female,21,Nagpur,Tier 2,Tier 2 (State Govt.),Biotechnology,7.6,1,Beginner,Beginner,Intermediate,Yes,2,Placed,10.06
+STU0117,Male,21,Raipur,Tier 3,Tier 3 (Private),Information Technology,7.4,0,Advanced,Intermediate,Intermediate,Yes,4,Placed,2.53
+STU0118,Female,22,Lucknow,Tier 2,Tier 3 (Private),Information Technology,7.26,1,Advanced,Advanced,Advanced,Yes,6,Placed,4.52
+STU0119,Female,22,Bangalore,Tier 1,Tier 2 (State Govt.),Data Science,6.29,4,Advanced,Beginner,Advanced,No,1,Not Placed,0.0
+STU0120,Male,23,Kochi,Tier 2,Tier 2 (State Govt.),Data Science,7.53,0,Advanced,Advanced,Intermediate,Yes,3,Placed,9.07
+STU0121,Male,22,Coimbatore,Tier 2,Tier 2 (State Govt.),Computer Science,7.1,1,Advanced,Beginner,Advanced,No,4,Placed,12.28
+STU0122,Female,21,Lucknow,Tier 2,Tier 3 (Private),Civil Engineering,4.63,7,Intermediate,Beginner,Intermediate,Yes,2,Not Placed,0.0
+STU0123,Male,22,Pune,Tier 1,Tier 3 (Private),Civil Engineering,8.05,0,Advanced,Advanced,Advanced,Yes,4,Placed,2.0
+STU0124,Female,21,Coimbatore,Tier 2,Tier 2 (State Govt.),Electrical Engineering,8.72,0,Intermediate,Beginner,Advanced,No,3,Placed,6.71
+STU0125,Male,21,Delhi,Tier 1,Tier 2 (State Govt.),Information Technology,7.71,0,Beginner,Advanced,Intermediate,Yes,3,Placed,11.62
+STU0126,Male,24,Hyderabad,Tier 1,Tier 2 (State Govt.),Chemical Engineering,9.03,0,Beginner,Advanced,Intermediate,Yes,4,Placed,5.23
+STU0127,Male,21,Chandigarh,Tier 2,Tier 2 (State Govt.),AI & ML,5.62,4,Advanced,Advanced,Beginner,Yes,4,Placed,13.7
+STU0128,Female,23,Bangalore,Tier 1,Tier 1 (IIT/NIT/IIIT),Information Technology,8.38,0,Beginner,Advanced,Intermediate,Yes,5,Placed,26.02
+STU0129,Male,22,Nagpur,Tier 2,Tier 3 (Private),AI & ML,4.73,4,Beginner,Advanced,Intermediate,Yes,3,Not Placed,0.0
+STU0130,Male,21,Guwahati,Tier 3,Tier 3 (Private),Mechanical Engineering,6.09,0,Beginner,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0131,Male,22,Mumbai,Tier 1,Tier 3 (Private),Information Technology,6.98,0,Advanced,Beginner,Beginner,No,3,Placed,6.24
+STU0132,Male,22,Delhi,Tier 1,Tier 3 (Private),Electrical Engineering,7.18,0,Intermediate,Intermediate,Beginner,Yes,2,Placed,9.16
+STU0133,Male,22,Chennai,Tier 1,Tier 3 (Private),Mechanical Engineering,6.75,1,Intermediate,Beginner,Beginner,Yes,2,Not Placed,0.0
+STU0134,Female,21,Patna,Tier 3,Tier 2 (State Govt.),Mechanical Engineering,5.83,4,Beginner,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0135,Female,23,Raipur,Tier 3,Tier 3 (Private),Electrical Engineering,5.75,3,Beginner,Advanced,Intermediate,No,1,Not Placed,0.0
+STU0136,Female,22,Coimbatore,Tier 2,Tier 3 (Private),Mechanical Engineering,7.92,1,Intermediate,Intermediate,Beginner,Yes,1,Placed,2.48
+STU0137,Female,22,Bangalore,Tier 1,Tier 2 (State Govt.),Civil Engineering,6.42,2,Intermediate,Intermediate,Intermediate,Yes,2,Placed,7.37
+STU0138,Male,22,Indore,Tier 2,Tier 2 (State Govt.),Electrical Engineering,7.13,0,Beginner,Beginner,Intermediate,Yes,4,Placed,5.53
+STU0139,Male,22,Jaipur,Tier 2,Tier 3 (Private),Civil Engineering,8.55,1,Beginner,Advanced,Intermediate,No,3,Not Placed,0.0
+STU0140,Female,22,Ahmedabad,Tier 2,Tier 3 (Private),Civil Engineering,4.38,4,Advanced,Beginner,Advanced,No,1,Not Placed,0.0
+STU0141,Male,23,Thiruvananthapuram,Tier 3,Tier 3 (Private),Civil Engineering,5.76,0,Intermediate,Advanced,Beginner,Yes,1,Placed,3.91
+STU0142,Male,23,Coimbatore,Tier 2,Tier 3 (Private),Electronics & Comm.,8.02,0,Intermediate,Intermediate,Intermediate,Yes,2,Placed,2.28
+STU0143,Female,21,Kochi,Tier 2,Tier 3 (Private),Civil Engineering,8.01,1,Beginner,Beginner,Beginner,Yes,3,Placed,7.33
+STU0144,Male,21,Mumbai,Tier 1,Tier 2 (State Govt.),Computer Science,6.46,2,Advanced,Intermediate,Beginner,Yes,2,Placed,8.15
+STU0145,Female,23,Jalandhar,Tier 3,Tier 3 (Private),Computer Science,9.2,0,Advanced,Intermediate,Beginner,Yes,3,Not Placed,0.0
+STU0146,Female,21,Ahmedabad,Tier 2,Tier 2 (State Govt.),AI & ML,6.86,2,Intermediate,Intermediate,Beginner,Yes,4,Placed,4.5
+STU0147,Male,24,Ahmedabad,Tier 2,Tier 3 (Private),Electrical Engineering,7.69,0,Intermediate,Intermediate,Advanced,Yes,1,Placed,5.34
+STU0148,Male,23,Lucknow,Tier 2,Tier 1 (IIT/NIT/IIIT),Civil Engineering,8.35,1,Beginner,Intermediate,Intermediate,Yes,4,Placed,9.85
+STU0149,Female,23,Raipur,Tier 3,Tier 2 (State Govt.),Civil Engineering,7.17,0,Intermediate,Advanced,Intermediate,No,1,Placed,6.53
+STU0150,Female,22,Ranchi,Tier 3,Tier 3 (Private),AI & ML,5.1,2,Intermediate,Advanced,Beginner,No,2,Placed,5.62
+STU0151,Female,21,Jalandhar,Tier 3,Tier 2 (State Govt.),Electronics & Comm.,6.93,2,Advanced,Intermediate,Advanced,No,3,Not Placed,0.0
+STU0152,Male,22,Nagpur,Tier 2,Tier 2 (State Govt.),Civil Engineering,7.36,1,Intermediate,Intermediate,Advanced,Yes,3,Placed,7.28
+STU0153,Male,22,Bhopal,Tier 2,Tier 3 (Private),Chemical Engineering,5.16,1,Beginner,Intermediate,Intermediate,Yes,2,Not Placed,0.0
+STU0154,Male,22,Jaipur,Tier 2,Tier 3 (Private),AI & ML,8.63,0,Advanced,Intermediate,Advanced,Yes,4,Not Placed,0.0
+STU0155,Male,22,Hyderabad,Tier 1,Tier 2 (State Govt.),Mechanical Engineering,8.11,0,Intermediate,Intermediate,Advanced,Yes,5,Placed,7.47
+STU0156,Female,21,Varanasi,Tier 3,Tier 3 (Private),Computer Science,7.01,2,Intermediate,Beginner,Intermediate,Yes,2,Placed,5.39
+STU0157,Male,22,Lucknow,Tier 2,Tier 3 (Private),Data Science,8.31,0,Intermediate,Intermediate,Beginner,Yes,3,Placed,11.12
+STU0158,Male,22,Varanasi,Tier 3,Tier 2 (State Govt.),Data Science,7.24,0,Advanced,Intermediate,Advanced,Yes,3,Placed,8.5
+STU0159,Female,23,Chandigarh,Tier 2,Tier 3 (Private),AI & ML,7.21,0,Intermediate,Advanced,Intermediate,No,5,Placed,2.22
+STU0160,Female,21,Kolkata,Tier 1,Tier 3 (Private),Biotechnology,5.6,3,Beginner,Intermediate,Beginner,No,1,Not Placed,0.0
+STU0161,Male,22,Chennai,Tier 1,Tier 3 (Private),Electronics & Comm.,4.96,5,Advanced,Beginner,Beginner,No,1,Not Placed,0.0
+STU0162,Male,22,Nagpur,Tier 2,Tier 2 (State Govt.),Computer Science,7.34,1,Advanced,Intermediate,Intermediate,Yes,4,Placed,10.53
+STU0163,Male,22,Pune,Tier 1,Tier 2 (State Govt.),Electrical Engineering,6.15,3,Intermediate,Advanced,Beginner,No,1,Not Placed,0.0
+STU0164,Male,23,Visakhapatnam,Tier 2,Tier 1 (IIT/NIT/IIIT),Information Technology,6.34,0,Beginner,Advanced,Beginner,No,2,Not Placed,0.0
+STU0165,Male,22,Kolkata,Tier 1,Tier 3 (Private),Biotechnology,7.23,0,Intermediate,Beginner,Advanced,No,1,Not Placed,0.0
+STU0166,Male,23,Mumbai,Tier 1,Tier 3 (Private),Mechanical Engineering,7.1,0,Beginner,Intermediate,Advanced,No,2,Not Placed,0.0
+STU0167,Male,23,Jaipur,Tier 2,Tier 3 (Private),Data Science,9.25,0,Beginner,Advanced,Advanced,Yes,3,Placed,4.04
+STU0168,Male,23,Ahmedabad,Tier 2,Tier 2 (State Govt.),Electrical Engineering,7.09,0,Intermediate,Advanced,Advanced,Yes,1,Not Placed,0.0
+STU0169,Male,24,Kochi,Tier 2,Tier 3 (Private),Electronics & Comm.,6.59,2,Intermediate,Intermediate,Beginner,No,3,Not Placed,0.0
+STU0170,Male,23,Kolkata,Tier 1,Tier 2 (State Govt.),Data Science,7.86,1,Advanced,Beginner,Intermediate,No,2,Placed,2.11
+STU0171,Male,22,Mumbai,Tier 1,Tier 1 (IIT/NIT/IIIT),Data Science,8.26,0,Advanced,Advanced,Intermediate,Yes,6,Placed,18.48
+STU0172,Female,23,Coimbatore,Tier 2,Tier 2 (State Govt.),AI & ML,8.28,0,Advanced,Intermediate,Beginner,Yes,4,Placed,9.95
+STU0173,Male,23,Jaipur,Tier 2,Tier 3 (Private),Data Science,6.49,0,Advanced,Advanced,Intermediate,No,2,Placed,3.67
+STU0174,Male,22,Chennai,Tier 1,Tier 2 (State Govt.),Biotechnology,7.58,0,Beginner,Beginner,Beginner,Yes,2,Placed,9.24
+STU0175,Male,22,Patna,Tier 3,Tier 2 (State Govt.),Mechanical Engineering,7.06,1,Beginner,Beginner,Advanced,Yes,2,Not Placed,0.0
+STU0176,Female,21,Hyderabad,Tier 1,Tier 3 (Private),Mechanical Engineering,5.6,5,Beginner,Intermediate,Advanced,Yes,1,Not Placed,0.0
+STU0177,Male,21,Chennai,Tier 1,Tier 1 (IIT/NIT/IIIT),Information Technology,7.74,0,Intermediate,Advanced,Beginner,No,4,Placed,17.15
+STU0178,Male,22,Bangalore,Tier 1,Tier 2 (State Govt.),Civil Engineering,8.31,0,Beginner,Beginner,Advanced,Yes,3,Placed,4.28
+STU0179,Female,23,Kolkata,Tier 1,Tier 2 (State Govt.),Civil Engineering,5.02,3,Beginner,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0180,Male,21,Lucknow,Tier 2,Tier 2 (State Govt.),Electronics & Comm.,6.4,2,Beginner,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0181,Female,23,Chennai,Tier 1,Tier 3 (Private),AI & ML,7.01,3,Advanced,Beginner,Intermediate,No,4,Placed,5.91
+STU0182,Male,22,Kochi,Tier 2,Tier 3 (Private),Mechanical Engineering,5.29,3,Beginner,Beginner,Intermediate,Yes,2,Not Placed,0.0
+STU0183,Female,23,Thiruvananthapuram,Tier 3,Tier 2 (State Govt.),Mechanical Engineering,8.26,0,Beginner,Advanced,Beginner,No,4,Placed,3.31
+STU0184,Male,22,Bhopal,Tier 2,Tier 3 (Private),Electronics & Comm.,7.46,1,Intermediate,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0185,Female,22,Dehradun,Tier 3,Tier 3 (Private),Civil Engineering,6.89,1,Beginner,Beginner,Advanced,No,1,Not Placed,0.0
+STU0186,Male,21,Jaipur,Tier 2,Tier 3 (Private),Electronics & Comm.,4.75,3,Advanced,Intermediate,Beginner,No,1,Placed,2.63
+STU0187,Male,21,Coimbatore,Tier 2,Tier 2 (State Govt.),Electronics & Comm.,8.3,0,Beginner,Beginner,Advanced,Yes,3,Placed,10.65
+STU0188,Male,22,Chandigarh,Tier 2,Tier 3 (Private),AI & ML,6.08,2,Advanced,Advanced,Intermediate,No,1,Placed,4.6
+STU0189,Female,23,Lucknow,Tier 2,Tier 3 (Private),Biotechnology,8.39,0,Intermediate,Intermediate,Beginner,No,3,Placed,8.32
+STU0190,Female,21,Jalandhar,Tier 3,Tier 1 (IIT/NIT/IIIT),Computer Science,6.86,0,Advanced,Advanced,Beginner,No,1,Placed,4.82
+STU0191,Female,22,Varanasi,Tier 3,Tier 3 (Private),Chemical Engineering,7.62,2,Intermediate,Advanced,Intermediate,No,3,Placed,2.79
+STU0192,Male,23,Mumbai,Tier 1,Tier 3 (Private),Biotechnology,7.66,1,Beginner,Intermediate,Advanced,No,3,Not Placed,0.0
+STU0193,Male,21,Indore,Tier 2,Tier 3 (Private),Civil Engineering,7.45,0,Intermediate,Advanced,Intermediate,No,2,Placed,5.13
+STU0194,Male,22,Mumbai,Tier 1,Tier 3 (Private),Information Technology,7.44,1,Intermediate,Advanced,Intermediate,No,4,Not Placed,0.0
+STU0195,Female,21,Delhi,Tier 1,Tier 3 (Private),Information Technology,6.17,1,Advanced,Advanced,Beginner,No,2,Placed,5.09
+STU0196,Female,21,Bangalore,Tier 1,Tier 3 (Private),Electrical Engineering,8.67,0,Beginner,Intermediate,Advanced,Yes,3,Placed,6.55
+STU0197,Female,21,Guwahati,Tier 3,Tier 1 (IIT/NIT/IIIT),Computer Science,7.09,3,Intermediate,Intermediate,Beginner,Yes,5,Placed,18.2
+STU0198,Male,22,Mysuru,Tier 3,Tier 2 (State Govt.),Chemical Engineering,7.65,1,Beginner,Beginner,Advanced,No,1,Placed,6.47
+STU0199,Male,22,Delhi,Tier 1,Tier 2 (State Govt.),Electrical Engineering,6.39,2,Beginner,Intermediate,Intermediate,No,1,Not Placed,0.0
+STU0200,Male,22,Kolkata,Tier 1,Tier 2 (State Govt.),Computer Science,9.81,0,Advanced,Intermediate,Advanced,No,3,Placed,10.33
+STU0201,Female,23,Kochi,Tier 2,Tier 3 (Private),Computer Science,5.91,3,Advanced,Intermediate,Beginner,No,2,Placed,3.22
+STU0202,Male,22,Hyderabad,Tier 1,Tier 1 (IIT/NIT/IIIT),Electronics & Comm.,7.68,1,Advanced,Advanced,Intermediate,No,2,Placed,22.75
+STU0203,Male,22,Bhopal,Tier 2,Tier 3 (Private),Civil Engineering,7.26,2,Beginner,Intermediate,Intermediate,Yes,1,Not Placed,0.0
+STU0204,Male,21,Bangalore,Tier 1,Tier 3 (Private),Information Technology,6.68,0,Advanced,Intermediate,Intermediate,Yes,5,Placed,2.0
+STU0205,Female,22,Hyderabad,Tier 1,Tier 3 (Private),Information Technology,5.06,0,Advanced,Intermediate,Intermediate,Yes,4,Placed,5.51
+STU0206,Male,22,Mumbai,Tier 1,Tier 3 (Private),Data Science,7.01,1,Advanced,Beginner,Beginner,Yes,2,Placed,4.89
+STU0207,Female,21,Bangalore,Tier 1,Tier 3 (Private),Information Technology,7.69,0,Advanced,Beginner,Intermediate,Yes,2,Placed,3.79
+STU0208,Male,22,Hyderabad,Tier 1,Tier 2 (State Govt.),Biotechnology,5.06,4,Beginner,Intermediate,Advanced,Yes,2,Placed,4.15
+STU0209,Female,21,Chandigarh,Tier 2,Tier 3 (Private),Chemical Engineering,4.47,5,Advanced,Beginner,Advanced,No,1,Not Placed,0.0
+STU0210,Male,22,Delhi,Tier 1,Tier 3 (Private),Mechanical Engineering,5.81,2,Advanced,Intermediate,Intermediate,No,1,Placed,3.18
+STU0211,Female,22,Raipur,Tier 3,Tier 3 (Private),Biotechnology,5.45,2,Beginner,Advanced,Advanced,No,1,Not Placed,0.0
+STU0212,Male,23,Lucknow,Tier 2,Tier 2 (State Govt.),Computer Science,6.09,2,Advanced,Intermediate,Advanced,No,3,Placed,8.06
+STU0213,Female,22,Delhi,Tier 1,Tier 1 (IIT/NIT/IIIT),Data Science,9.39,0,Beginner,Intermediate,Advanced,Yes,4,Placed,14.84
+STU0214,Male,21,Bhopal,Tier 2,Tier 3 (Private),Information Technology,5.87,3,Advanced,Intermediate,Advanced,Yes,4,Not Placed,0.0
+STU0215,Male,22,Jaipur,Tier 2,Tier 3 (Private),Mechanical Engineering,5.26,5,Intermediate,Beginner,Beginner,Yes,2,Not Placed,0.0
+STU0216,Female,22,Ahmedabad,Tier 2,Tier 3 (Private),Data Science,5.23,2,Advanced,Intermediate,Advanced,No,3,Placed,5.17
+STU0217,Male,22,Hyderabad,Tier 1,Tier 2 (State Govt.),Electrical Engineering,8.01,0,Intermediate,Advanced,Intermediate,Yes,5,Placed,6.02
+STU0218,Male,22,Kolkata,Tier 1,Tier 3 (Private),Computer Science,5.66,4,Advanced,Intermediate,Advanced,Yes,1,Placed,9.18
+STU0219,Male,23,Delhi,Tier 1,Tier 3 (Private),AI & ML,5.26,1,Advanced,Beginner,Advanced,Yes,4,Placed,7.47
+STU0220,Female,22,Ranchi,Tier 3,Tier 3 (Private),Chemical Engineering,5.12,4,Beginner,Beginner,Beginner,No,1,Not Placed,0.0
+STU0221,Male,22,Delhi,Tier 1,Tier 2 (State Govt.),Electronics & Comm.,7.47,1,Advanced,Beginner,Advanced,No,1,Not Placed,0.0
+STU0222,Female,23,Coimbatore,Tier 2,Tier 3 (Private),Data Science,8.85,0,Advanced,Advanced,Intermediate,Yes,5,Placed,7.59
+STU0223,Male,21,Hyderabad,Tier 1,Tier 3 (Private),Mechanical Engineering,7.59,0,Beginner,Beginner,Intermediate,Yes,3,Placed,6.33
+STU0224,Female,22,Kolkata,Tier 1,Tier 3 (Private),Data Science,7.8,0,Advanced,Advanced,Beginner,No,3,Placed,4.82
+STU0225,Female,21,Jalandhar,Tier 3,Tier 3 (Private),Data Science,6.87,0,Advanced,Intermediate,Intermediate,No,3,Placed,4.12
+STU0226,Male,21,Mangalore,Tier 3,Tier 3 (Private),Computer Science,7.17,2,Advanced,Advanced,Intermediate,Yes,4,Placed,5.82
+STU0227,Male,21,Pune,Tier 1,Tier 2 (State Govt.),Civil Engineering,5.12,4,Intermediate,Beginner,Advanced,Yes,1,Not Placed,0.0
+STU0228,Male,21,Kolkata,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,5.75,3,Advanced,Beginner,Advanced,No,1,Placed,16.69
+STU0229,Female,23,Hyderabad,Tier 1,Tier 2 (State Govt.),Chemical Engineering,6.71,0,Advanced,Intermediate,Intermediate,Yes,3,Placed,9.04
+STU0230,Male,21,Visakhapatnam,Tier 2,Tier 3 (Private),Chemical Engineering,8.89,0,Beginner,Beginner,Intermediate,Yes,2,Placed,7.22
+STU0231,Female,21,Bhopal,Tier 2,Tier 3 (Private),Computer Science,8.72,0,Intermediate,Advanced,Beginner,Yes,6,Placed,4.07
+STU0232,Female,22,Jaipur,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,7.04,0,Beginner,Advanced,Advanced,No,3,Placed,6.8
+STU0233,Male,22,Chennai,Tier 1,Tier 3 (Private),Electrical Engineering,7.8,0,Intermediate,Advanced,Intermediate,No,3,Placed,9.0
+STU0234,Male,22,Kolkata,Tier 1,Tier 3 (Private),Computer Science,5.05,3,Intermediate,Intermediate,Beginner,Yes,3,Placed,6.92
+STU0235,Male,23,Bangalore,Tier 1,Tier 2 (State Govt.),Information Technology,7.16,1,Advanced,Beginner,Intermediate,Yes,3,Placed,7.3
+STU0236,Female,22,Bangalore,Tier 1,Tier 2 (State Govt.),Chemical Engineering,6.24,2,Beginner,Intermediate,Intermediate,No,1,Not Placed,0.0
+STU0237,Male,22,Patna,Tier 3,Tier 1 (IIT/NIT/IIIT),Data Science,7.52,2,Advanced,Intermediate,Intermediate,No,4,Placed,11.01
+STU0238,Male,22,Mangalore,Tier 3,Tier 3 (Private),Computer Science,6.09,2,Advanced,Intermediate,Advanced,No,3,Not Placed,0.0
+STU0239,Male,21,Kolkata,Tier 1,Tier 1 (IIT/NIT/IIIT),Civil Engineering,7.08,0,Beginner,Beginner,Advanced,Yes,4,Placed,19.93
+STU0240,Female,23,Bhopal,Tier 2,Tier 3 (Private),Biotechnology,5.79,0,Intermediate,Beginner,Intermediate,No,1,Placed,4.26
+STU0241,Female,21,Hyderabad,Tier 1,Tier 3 (Private),Data Science,5.7,1,Advanced,Intermediate,Beginner,No,2,Placed,5.37
+STU0242,Male,22,Pune,Tier 1,Tier 2 (State Govt.),Electronics & Comm.,7.08,2,Intermediate,Intermediate,Intermediate,Yes,2,Placed,10.66
+STU0243,Male,23,Chandigarh,Tier 2,Tier 3 (Private),Computer Science,6.8,1,Intermediate,Advanced,Beginner,Yes,2,Placed,2.0
+STU0244,Male,22,Ranchi,Tier 3,Tier 2 (State Govt.),Biotechnology,6.29,0,Beginner,Intermediate,Intermediate,Yes,2,Placed,8.34
+STU0245,Female,22,Visakhapatnam,Tier 2,Tier 3 (Private),Mechanical Engineering,7.06,1,Beginner,Beginner,Advanced,Yes,3,Not Placed,0.0
+STU0246,Female,23,Visakhapatnam,Tier 2,Tier 3 (Private),Mechanical Engineering,6.33,1,Intermediate,Beginner,Advanced,No,1,Not Placed,0.0
+STU0247,Female,22,Bhopal,Tier 2,Tier 3 (Private),Mechanical Engineering,7.55,0,Beginner,Beginner,Beginner,No,3,Placed,2.38
+STU0248,Male,22,Delhi,Tier 1,Tier 2 (State Govt.),Computer Science,6.53,1,Intermediate,Beginner,Intermediate,Yes,4,Placed,4.23
+STU0249,Female,22,Chandigarh,Tier 2,Tier 2 (State Govt.),Computer Science,6.35,2,Intermediate,Intermediate,Beginner,Yes,3,Placed,6.48
+STU0250,Male,22,Delhi,Tier 1,Tier 3 (Private),Data Science,6.36,0,Beginner,Advanced,Intermediate,No,2,Not Placed,0.0
+STU0251,Female,21,Jaipur,Tier 2,Tier 3 (Private),Mechanical Engineering,6.38,4,Intermediate,Advanced,Advanced,No,1,Not Placed,0.0
+STU0252,Male,24,Ranchi,Tier 3,Tier 3 (Private),Electrical Engineering,6.8,0,Intermediate,Beginner,Intermediate,No,1,Placed,6.41
+STU0253,Female,23,Delhi,Tier 1,Tier 1 (IIT/NIT/IIIT),Computer Science,9.81,0,Intermediate,Intermediate,Beginner,No,3,Placed,7.01
+STU0254,Male,21,Chandigarh,Tier 2,Tier 2 (State Govt.),Civil Engineering,7.82,0,Intermediate,Intermediate,Intermediate,Yes,4,Placed,10.11
+STU0255,Male,21,Chandigarh,Tier 2,Tier 2 (State Govt.),Electrical Engineering,9.15,0,Beginner,Intermediate,Intermediate,Yes,3,Placed,9.49
+STU0256,Male,23,Pune,Tier 1,Tier 3 (Private),Electrical Engineering,7.11,0,Advanced,Beginner,Advanced,No,1,Placed,4.71
+STU0257,Female,22,Delhi,Tier 1,Tier 3 (Private),Computer Science,4.98,6,Advanced,Intermediate,Intermediate,Yes,3,Not Placed,0.0
+STU0258,Male,22,Thiruvananthapuram,Tier 3,Tier 3 (Private),Civil Engineering,10.0,1,Advanced,Beginner,Advanced,Yes,5,Placed,4.89
+STU0259,Female,21,Pune,Tier 1,Tier 3 (Private),Computer Science,8.02,1,Beginner,Advanced,Intermediate,No,4,Placed,5.51
+STU0260,Female,21,Mysuru,Tier 3,Tier 2 (State Govt.),Mechanical Engineering,9.15,0,Intermediate,Beginner,Intermediate,Yes,4,Placed,6.95
+STU0261,Male,21,Ahmedabad,Tier 2,Tier 3 (Private),Biotechnology,5.8,0,Intermediate,Advanced,Advanced,No,1,Not Placed,0.0
+STU0262,Male,23,Ahmedabad,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,7.94,1,Intermediate,Intermediate,Advanced,Yes,2,Placed,4.56
+STU0263,Male,22,Hyderabad,Tier 1,Tier 3 (Private),Information Technology,6.47,0,Intermediate,Beginner,Advanced,No,3,Placed,2.0
+STU0264,Male,22,Delhi,Tier 1,Tier 3 (Private),Computer Science,6.78,1,Advanced,Beginner,Beginner,Yes,3,Placed,8.74
+STU0265,Female,22,Guwahati,Tier 3,Tier 1 (IIT/NIT/IIIT),Data Science,7.23,2,Intermediate,Intermediate,Beginner,Yes,5,Placed,21.76
+STU0266,Male,23,Kolkata,Tier 1,Tier 2 (State Govt.),Computer Science,5.56,2,Intermediate,Advanced,Intermediate,No,1,Not Placed,0.0
+STU0267,Female,21,Bangalore,Tier 1,Tier 2 (State Govt.),Biotechnology,7.93,2,Intermediate,Intermediate,Beginner,Yes,3,Placed,9.4
+STU0268,Male,21,Jaipur,Tier 2,Tier 2 (State Govt.),Information Technology,7.37,0,Advanced,Intermediate,Beginner,No,2,Placed,4.45
+STU0269,Male,23,Pune,Tier 1,Tier 3 (Private),Mechanical Engineering,5.38,0,Beginner,Beginner,Advanced,No,1,Not Placed,0.0
+STU0270,Male,23,Mysuru,Tier 3,Tier 3 (Private),Electronics & Comm.,7.96,2,Intermediate,Advanced,Intermediate,No,3,Placed,4.57
+STU0271,Male,22,Chandigarh,Tier 2,Tier 3 (Private),Electronics & Comm.,5.74,2,Intermediate,Beginner,Beginner,No,1,Not Placed,0.0
+STU0272,Female,22,Chennai,Tier 1,Tier 3 (Private),Computer Science,6.62,0,Intermediate,Advanced,Intermediate,No,2,Placed,5.75
+STU0273,Female,22,Dehradun,Tier 3,Tier 3 (Private),Computer Science,4.62,2,Intermediate,Intermediate,Beginner,Yes,4,Not Placed,0.0
+STU0274,Female,23,Thiruvananthapuram,Tier 3,Tier 1 (IIT/NIT/IIIT),Information Technology,5.73,1,Advanced,Intermediate,Advanced,Yes,3,Placed,6.68
+STU0275,Male,22,Jaipur,Tier 2,Tier 2 (State Govt.),Information Technology,7.9,1,Intermediate,Advanced,Intermediate,Yes,4,Placed,4.74
+STU0276,Male,21,Hyderabad,Tier 1,Tier 3 (Private),Mechanical Engineering,4.66,4,Beginner,Advanced,Beginner,No,1,Placed,2.0
+STU0277,Male,21,Dehradun,Tier 3,Tier 3 (Private),AI & ML,5.03,1,Advanced,Intermediate,Intermediate,No,2,Placed,4.63
+STU0278,Female,22,Dehradun,Tier 3,Tier 3 (Private),Electronics & Comm.,6.16,2,Intermediate,Advanced,Advanced,Yes,2,Not Placed,0.0
+STU0279,Female,21,Mumbai,Tier 1,Tier 1 (IIT/NIT/IIIT),Electrical Engineering,7.59,0,Beginner,Beginner,Advanced,Yes,2,Placed,16.22
+STU0280,Male,21,Coimbatore,Tier 2,Tier 3 (Private),Mechanical Engineering,7.79,3,Intermediate,Beginner,Advanced,Yes,4,Placed,2.0
+STU0281,Male,22,Mumbai,Tier 1,Tier 2 (State Govt.),Electronics & Comm.,6.56,0,Beginner,Intermediate,Advanced,No,2,Placed,6.59
+STU0282,Male,24,Thiruvananthapuram,Tier 3,Tier 3 (Private),Computer Science,6.53,3,Beginner,Intermediate,Beginner,Yes,2,Placed,5.25
+STU0283,Female,22,Bangalore,Tier 1,Tier 2 (State Govt.),Information Technology,7.36,1,Intermediate,Advanced,Intermediate,Yes,4,Placed,6.97
+STU0284,Male,23,Ahmedabad,Tier 2,Tier 1 (IIT/NIT/IIIT),Electrical Engineering,7.51,0,Beginner,Intermediate,Intermediate,No,1,Placed,13.24
+STU0285,Female,22,Chandigarh,Tier 2,Tier 3 (Private),Mechanical Engineering,6.5,1,Beginner,Beginner,Advanced,No,2,Placed,2.0
+STU0286,Male,22,Bhopal,Tier 2,Tier 3 (Private),Electrical Engineering,4.65,1,Advanced,Advanced,Advanced,Yes,2,Placed,4.18
+STU0287,Male,24,Pune,Tier 1,Tier 3 (Private),Biotechnology,6.56,0,Beginner,Intermediate,Beginner,No,2,Not Placed,0.0
+STU0288,Female,21,Pune,Tier 1,Tier 1 (IIT/NIT/IIIT),Chemical Engineering,8.1,0,Advanced,Advanced,Advanced,Yes,4,Placed,14.18
+STU0289,Male,23,Visakhapatnam,Tier 2,Tier 2 (State Govt.),Computer Science,7.54,0,Advanced,Advanced,Beginner,No,4,Placed,7.1
+STU0290,Male,22,Delhi,Tier 1,Tier 3 (Private),Biotechnology,6.5,2,Beginner,Intermediate,Intermediate,No,2,Placed,5.33
+STU0291,Male,22,Hyderabad,Tier 1,Tier 1 (IIT/NIT/IIIT),Computer Science,8.44,0,Advanced,Advanced,Beginner,No,3,Placed,10.86
+STU0292,Female,24,Nagpur,Tier 2,Tier 2 (State Govt.),AI & ML,5.24,5,Advanced,Intermediate,Advanced,No,2,Placed,2.0
+STU0293,Female,21,Visakhapatnam,Tier 2,Tier 3 (Private),Electronics & Comm.,7.66,0,Advanced,Beginner,Intermediate,Yes,1,Placed,4.4
+STU0294,Female,22,Guwahati,Tier 3,Tier 3 (Private),Electronics & Comm.,7.39,0,Intermediate,Intermediate,Advanced,No,1,Placed,5.51
+STU0295,Female,23,Lucknow,Tier 2,Tier 2 (State Govt.),AI & ML,6.68,0,Advanced,Intermediate,Intermediate,No,2,Placed,5.99
+STU0296,Female,21,Coimbatore,Tier 2,Tier 1 (IIT/NIT/IIIT),Biotechnology,6.88,0,Beginner,Advanced,Intermediate,No,2,Not Placed,0.0
+STU0297,Female,23,Pune,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,8.91,0,Intermediate,Beginner,Advanced,Yes,3,Placed,10.74
+STU0298,Male,21,Kolkata,Tier 1,Tier 3 (Private),Mechanical Engineering,6.95,0,Beginner,Intermediate,Beginner,No,3,Placed,3.44
+STU0299,Male,22,Pune,Tier 1,Tier 3 (Private),Data Science,5.16,0,Advanced,Advanced,Beginner,Yes,3,Not Placed,0.0
+STU0300,Female,22,Delhi,Tier 1,Tier 3 (Private),AI & ML,5.53,1,Intermediate,Advanced,Advanced,Yes,1,Not Placed,0.0
+STU0301,Female,23,Mysuru,Tier 3,Tier 1 (IIT/NIT/IIIT),Civil Engineering,9.11,0,Beginner,Intermediate,Advanced,Yes,3,Placed,6.59
+STU0302,Male,24,Delhi,Tier 1,Tier 3 (Private),Computer Science,4.43,5,Advanced,Beginner,Intermediate,Yes,2,Not Placed,0.0
+STU0303,Female,23,Indore,Tier 2,Tier 3 (Private),Mechanical Engineering,7.53,1,Intermediate,Intermediate,Advanced,No,2,Placed,5.46
+STU0304,Male,23,Indore,Tier 2,Tier 3 (Private),Chemical Engineering,7.05,0,Beginner,Beginner,Advanced,Yes,4,Placed,5.57
+STU0305,Female,22,Delhi,Tier 1,Tier 3 (Private),Information Technology,8.68,0,Intermediate,Advanced,Advanced,Yes,4,Placed,5.85
+STU0306,Male,23,Chennai,Tier 1,Tier 2 (State Govt.),Mechanical Engineering,7.5,2,Intermediate,Advanced,Beginner,Yes,3,Not Placed,0.0
+STU0307,Female,21,Mangalore,Tier 3,Tier 2 (State Govt.),Electronics & Comm.,7.27,0,Beginner,Advanced,Beginner,Yes,2,Not Placed,0.0
+STU0308,Female,22,Thiruvananthapuram,Tier 3,Tier 2 (State Govt.),Electrical Engineering,8.53,0,Beginner,Intermediate,Intermediate,Yes,5,Placed,7.03
+STU0309,Male,22,Pune,Tier 1,Tier 2 (State Govt.),Data Science,6.3,1,Advanced,Intermediate,Advanced,Yes,2,Placed,6.65
+STU0310,Male,22,Raipur,Tier 3,Tier 3 (Private),Data Science,7.71,0,Beginner,Intermediate,Advanced,No,3,Placed,2.12
+STU0311,Male,23,Chandigarh,Tier 2,Tier 1 (IIT/NIT/IIIT),Biotechnology,8.27,0,Beginner,Beginner,Intermediate,Yes,4,Placed,8.46
+STU0312,Female,21,Mumbai,Tier 1,Tier 3 (Private),Biotechnology,6.6,0,Intermediate,Intermediate,Intermediate,No,2,Not Placed,0.0
+STU0313,Male,21,Bhopal,Tier 2,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,7.72,0,Beginner,Intermediate,Advanced,Yes,2,Not Placed,0.0
+STU0314,Male,24,Chandigarh,Tier 2,Tier 3 (Private),Civil Engineering,4.62,3,Beginner,Intermediate,Advanced,No,1,Placed,2.0
+STU0315,Male,24,Bhopal,Tier 2,Tier 2 (State Govt.),AI & ML,7.91,0,Advanced,Advanced,Intermediate,No,3,Placed,11.63
+STU0316,Female,21,Visakhapatnam,Tier 2,Tier 3 (Private),Data Science,6.85,0,Advanced,Advanced,Advanced,Yes,3,Not Placed,0.0
+STU0317,Female,22,Thiruvananthapuram,Tier 3,Tier 1 (IIT/NIT/IIIT),Electrical Engineering,7.84,0,Intermediate,Advanced,Intermediate,Yes,3,Placed,11.41
+STU0318,Female,24,Pune,Tier 1,Tier 3 (Private),Computer Science,5.38,3,Advanced,Intermediate,Intermediate,Yes,3,Not Placed,0.0
+STU0319,Male,22,Dehradun,Tier 3,Tier 2 (State Govt.),Data Science,6.84,1,Advanced,Intermediate,Advanced,No,1,Placed,8.05
+STU0320,Male,21,Chennai,Tier 1,Tier 3 (Private),Computer Science,7.24,0,Intermediate,Intermediate,Beginner,Yes,5,Placed,4.51
+STU0321,Female,23,Bangalore,Tier 1,Tier 3 (Private),AI & ML,6.81,2,Advanced,Advanced,Intermediate,No,2,Placed,7.93
+STU0322,Male,21,Nagpur,Tier 2,Tier 3 (Private),Data Science,7.65,0,Advanced,Advanced,Intermediate,Yes,3,Placed,8.97
+STU0323,Male,22,Indore,Tier 2,Tier 3 (Private),Civil Engineering,7.33,0,Intermediate,Beginner,Intermediate,No,2,Placed,3.16
+STU0324,Male,21,Lucknow,Tier 2,Tier 3 (Private),Civil Engineering,7.62,0,Intermediate,Beginner,Intermediate,Yes,3,Not Placed,0.0
+STU0325,Female,22,Patna,Tier 3,Tier 3 (Private),Mechanical Engineering,4.87,2,Beginner,Beginner,Beginner,Yes,2,Placed,5.41
+STU0326,Female,23,Jaipur,Tier 2,Tier 2 (State Govt.),Computer Science,6.24,1,Intermediate,Intermediate,Intermediate,Yes,2,Placed,9.01
+STU0327,Male,23,Coimbatore,Tier 2,Tier 3 (Private),Electronics & Comm.,5.63,4,Advanced,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0328,Male,24,Kolkata,Tier 1,Tier 3 (Private),Computer Science,7.81,2,Intermediate,Intermediate,Intermediate,Yes,3,Placed,8.63
+STU0329,Female,23,Chennai,Tier 1,Tier 1 (IIT/NIT/IIIT),Information Technology,8.23,0,Advanced,Intermediate,Intermediate,Yes,3,Placed,20.2
+STU0330,Male,21,Chennai,Tier 1,Tier 3 (Private),Mechanical Engineering,8.77,0,Beginner,Advanced,Intermediate,Yes,3,Placed,5.83
+STU0331,Male,21,Pune,Tier 1,Tier 3 (Private),Mechanical Engineering,4.51,1,Beginner,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0332,Female,22,Pune,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,5.92,1,Intermediate,Intermediate,Advanced,No,1,Placed,19.42
+STU0333,Male,22,Hyderabad,Tier 1,Tier 2 (State Govt.),AI & ML,8.12,0,Advanced,Beginner,Intermediate,Yes,3,Placed,9.73
+STU0334,Female,21,Ahmedabad,Tier 2,Tier 2 (State Govt.),Data Science,7.94,0,Advanced,Intermediate,Beginner,Yes,4,Placed,8.1
+STU0335,Male,22,Guwahati,Tier 3,Tier 3 (Private),Electrical Engineering,5.07,0,Intermediate,Intermediate,Advanced,No,1,Placed,4.96
+STU0336,Female,23,Nagpur,Tier 2,Tier 2 (State Govt.),Electrical Engineering,4.71,5,Intermediate,Beginner,Advanced,No,1,Not Placed,0.0
+STU0337,Female,22,Visakhapatnam,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,6.79,0,Beginner,Advanced,Advanced,No,1,Not Placed,0.0
+STU0338,Male,23,Jalandhar,Tier 3,Tier 2 (State Govt.),Computer Science,7.93,3,Beginner,Advanced,Beginner,No,4,Placed,2.0
+STU0339,Male,24,Visakhapatnam,Tier 2,Tier 2 (State Govt.),AI & ML,4.94,2,Intermediate,Intermediate,Beginner,No,2,Not Placed,0.0
+STU0340,Male,23,Bangalore,Tier 1,Tier 2 (State Govt.),Computer Science,7.68,1,Advanced,Beginner,Beginner,Yes,3,Placed,12.34
+STU0341,Male,21,Chandigarh,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,7.74,1,Intermediate,Intermediate,Advanced,No,3,Placed,3.3
+STU0342,Female,22,Coimbatore,Tier 2,Tier 2 (State Govt.),AI & ML,7.06,1,Intermediate,Intermediate,Advanced,Yes,6,Placed,14.21
+STU0343,Female,22,Kochi,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,8.18,0,Beginner,Intermediate,Advanced,No,2,Placed,5.09
+STU0344,Male,21,Varanasi,Tier 3,Tier 3 (Private),Civil Engineering,5.19,1,Advanced,Intermediate,Beginner,No,1,Not Placed,0.0
+STU0345,Male,22,Mumbai,Tier 1,Tier 2 (State Govt.),Civil Engineering,8.27,0,Intermediate,Beginner,Advanced,No,2,Placed,6.26
+STU0346,Female,22,Indore,Tier 2,Tier 3 (Private),Chemical Engineering,4.97,2,Intermediate,Beginner,Intermediate,No,1,Placed,2.39
+STU0347,Male,22,Bhopal,Tier 2,Tier 3 (Private),Civil Engineering,7.22,1,Beginner,Beginner,Advanced,Yes,3,Placed,5.92
+STU0348,Male,21,Mysuru,Tier 3,Tier 1 (IIT/NIT/IIIT),Computer Science,8.11,0,Advanced,Intermediate,Advanced,Yes,6,Placed,8.47
+STU0349,Female,23,Kochi,Tier 2,Tier 2 (State Govt.),Computer Science,6.48,2,Beginner,Beginner,Advanced,No,2,Not Placed,0.0
+STU0350,Female,23,Coimbatore,Tier 2,Tier 1 (IIT/NIT/IIIT),Data Science,8.38,1,Advanced,Intermediate,Beginner,Yes,3,Placed,27.64
+STU0351,Male,22,Ahmedabad,Tier 2,Tier 3 (Private),Electronics & Comm.,5.72,2,Beginner,Beginner,Advanced,No,1,Placed,6.92
+STU0352,Male,23,Pune,Tier 1,Tier 2 (State Govt.),Data Science,7.69,1,Advanced,Advanced,Advanced,No,3,Placed,15.6
+STU0353,Male,21,Kochi,Tier 2,Tier 3 (Private),Civil Engineering,5.86,2,Advanced,Advanced,Intermediate,Yes,2,Placed,6.09
+STU0354,Male,21,Hyderabad,Tier 1,Tier 3 (Private),Mechanical Engineering,7.65,0,Intermediate,Intermediate,Intermediate,Yes,3,Placed,9.57
+STU0355,Female,22,Kochi,Tier 2,Tier 2 (State Govt.),Information Technology,7.0,0,Intermediate,Advanced,Intermediate,Yes,4,Placed,10.46
+STU0356,Male,21,Chennai,Tier 1,Tier 1 (IIT/NIT/IIIT),Biotechnology,8.23,0,Intermediate,Intermediate,Advanced,Yes,5,Placed,11.24
+STU0357,Male,21,Ranchi,Tier 3,Tier 3 (Private),AI & ML,10.0,0,Intermediate,Advanced,Intermediate,No,4,Placed,3.58
+STU0358,Male,23,Kochi,Tier 2,Tier 2 (State Govt.),Electronics & Comm.,6.84,2,Intermediate,Beginner,Advanced,No,3,Placed,8.18
+STU0359,Male,23,Hyderabad,Tier 1,Tier 3 (Private),Electrical Engineering,5.45,5,Beginner,Advanced,Intermediate,No,1,Not Placed,0.0
+STU0360,Female,22,Bhopal,Tier 2,Tier 3 (Private),Computer Science,5.83,5,Advanced,Advanced,Advanced,Yes,1,Not Placed,0.0
+STU0361,Male,21,Bhopal,Tier 2,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,7.62,0,Beginner,Beginner,Beginner,Yes,1,Placed,13.57
+STU0362,Male,23,Visakhapatnam,Tier 2,Tier 1 (IIT/NIT/IIIT),Computer Science,8.23,0,Intermediate,Intermediate,Beginner,Yes,4,Placed,15.91
+STU0363,Male,23,Mangalore,Tier 3,Tier 3 (Private),Electrical Engineering,6.93,0,Beginner,Intermediate,Intermediate,No,2,Placed,3.02
+STU0364,Male,22,Pune,Tier 1,Tier 3 (Private),AI & ML,6.89,0,Advanced,Intermediate,Intermediate,No,2,Placed,8.05
+STU0365,Male,22,Chandigarh,Tier 2,Tier 3 (Private),Mechanical Engineering,5.79,2,Intermediate,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0366,Female,23,Guwahati,Tier 3,Tier 2 (State Govt.),Computer Science,7.43,2,Advanced,Advanced,Intermediate,No,2,Not Placed,0.0
+STU0367,Female,22,Lucknow,Tier 2,Tier 3 (Private),Electronics & Comm.,4.0,4,Advanced,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0368,Male,22,Mumbai,Tier 1,Tier 3 (Private),Data Science,8.53,0,Intermediate,Advanced,Beginner,Yes,5,Not Placed,0.0
+STU0369,Male,21,Varanasi,Tier 3,Tier 3 (Private),Electronics & Comm.,6.14,2,Intermediate,Intermediate,Beginner,No,1,Not Placed,0.0
+STU0370,Male,21,Lucknow,Tier 2,Tier 2 (State Govt.),Data Science,6.0,0,Advanced,Intermediate,Advanced,Yes,4,Placed,6.01
+STU0371,Male,22,Chennai,Tier 1,Tier 2 (State Govt.),Electrical Engineering,6.41,0,Intermediate,Advanced,Advanced,No,1,Not Placed,0.0
+STU0372,Male,22,Visakhapatnam,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,8.31,0,Beginner,Advanced,Intermediate,No,2,Not Placed,0.0
+STU0373,Male,23,Chandigarh,Tier 2,Tier 1 (IIT/NIT/IIIT),Biotechnology,8.28,0,Beginner,Intermediate,Intermediate,Yes,3,Placed,21.4
+STU0374,Female,21,Pune,Tier 1,Tier 2 (State Govt.),Computer Science,5.97,1,Advanced,Intermediate,Intermediate,Yes,3,Placed,6.79
+STU0375,Male,22,Mysuru,Tier 3,Tier 2 (State Govt.),Chemical Engineering,6.42,3,Beginner,Beginner,Intermediate,No,1,Placed,8.52
+STU0376,Male,22,Kochi,Tier 2,Tier 1 (IIT/NIT/IIIT),Civil Engineering,8.49,0,Intermediate,Beginner,Beginner,Yes,4,Placed,16.27
+STU0377,Female,21,Chandigarh,Tier 2,Tier 3 (Private),Electrical Engineering,6.44,1,Beginner,Intermediate,Beginner,No,1,Not Placed,0.0
+STU0378,Male,21,Mangalore,Tier 3,Tier 2 (State Govt.),Computer Science,6.53,0,Intermediate,Advanced,Intermediate,No,3,Placed,4.51
+STU0379,Female,22,Bangalore,Tier 1,Tier 3 (Private),Computer Science,7.49,2,Intermediate,Beginner,Beginner,No,4,Placed,3.75
+STU0380,Male,21,Lucknow,Tier 2,Tier 3 (Private),Mechanical Engineering,7.47,3,Intermediate,Advanced,Intermediate,No,2,Placed,2.0
+STU0381,Female,24,Visakhapatnam,Tier 2,Tier 3 (Private),Information Technology,7.99,2,Advanced,Intermediate,Intermediate,Yes,4,Placed,7.51
+STU0382,Female,22,Delhi,Tier 1,Tier 3 (Private),Civil Engineering,8.41,0,Beginner,Beginner,Intermediate,Yes,4,Placed,7.17
+STU0383,Male,21,Indore,Tier 2,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,7.63,0,Intermediate,Beginner,Advanced,Yes,3,Placed,13.0
+STU0384,Female,23,Hyderabad,Tier 1,Tier 3 (Private),Computer Science,4.38,5,Advanced,Advanced,Advanced,Yes,3,Not Placed,0.0
+STU0385,Male,21,Jaipur,Tier 2,Tier 3 (Private),Biotechnology,5.27,1,Advanced,Advanced,Advanced,No,1,Placed,7.72
+STU0386,Male,22,Patna,Tier 3,Tier 3 (Private),Electrical Engineering,5.43,0,Intermediate,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0387,Male,23,Indore,Tier 2,Tier 1 (IIT/NIT/IIIT),Chemical Engineering,7.25,1,Beginner,Intermediate,Intermediate,Yes,3,Placed,18.07
+STU0388,Male,23,Mangalore,Tier 3,Tier 1 (IIT/NIT/IIIT),AI & ML,7.9,1,Advanced,Advanced,Intermediate,No,4,Placed,6.59
+STU0389,Male,23,Visakhapatnam,Tier 2,Tier 3 (Private),Electrical Engineering,5.25,3,Beginner,Intermediate,Intermediate,No,1,Not Placed,0.0
+STU0390,Male,24,Varanasi,Tier 3,Tier 2 (State Govt.),Electrical Engineering,8.67,0,Intermediate,Intermediate,Beginner,No,2,Placed,7.77
+STU0391,Male,21,Kochi,Tier 2,Tier 3 (Private),Electronics & Comm.,6.41,1,Beginner,Beginner,Advanced,No,1,Not Placed,0.0
+STU0392,Male,21,Bangalore,Tier 1,Tier 3 (Private),Electronics & Comm.,7.09,1,Beginner,Intermediate,Intermediate,No,3,Not Placed,0.0
+STU0393,Female,22,Mumbai,Tier 1,Tier 1 (IIT/NIT/IIIT),Information Technology,6.64,2,Intermediate,Intermediate,Beginner,Yes,4,Placed,8.38
+STU0394,Male,22,Chandigarh,Tier 2,Tier 3 (Private),Mechanical Engineering,7.13,0,Beginner,Beginner,Advanced,Yes,2,Placed,5.58
+STU0395,Female,22,Mysuru,Tier 3,Tier 3 (Private),Information Technology,6.47,1,Intermediate,Advanced,Advanced,Yes,3,Not Placed,0.0
+STU0396,Male,22,Visakhapatnam,Tier 2,Tier 3 (Private),Electrical Engineering,5.83,0,Intermediate,Advanced,Advanced,Yes,1,Placed,5.81
+STU0397,Male,23,Mumbai,Tier 1,Tier 3 (Private),Computer Science,4.0,6,Advanced,Intermediate,Intermediate,No,1,Placed,2.96
+STU0398,Female,22,Kolkata,Tier 1,Tier 2 (State Govt.),Chemical Engineering,5.03,0,Beginner,Beginner,Beginner,Yes,2,Not Placed,0.0
+STU0399,Male,22,Chandigarh,Tier 2,Tier 2 (State Govt.),Computer Science,5.33,2,Advanced,Advanced,Beginner,No,3,Not Placed,0.0
+STU0400,Female,24,Indore,Tier 2,Tier 3 (Private),Electronics & Comm.,6.92,1,Intermediate,Intermediate,Advanced,No,2,Placed,2.89
+STU0401,Female,23,Ahmedabad,Tier 2,Tier 2 (State Govt.),Computer Science,9.0,0,Advanced,Intermediate,Advanced,Yes,5,Placed,14.15
+STU0402,Male,22,Guwahati,Tier 3,Tier 3 (Private),AI & ML,5.88,1,Advanced,Intermediate,Beginner,No,2,Placed,4.47
+STU0403,Female,22,Jalandhar,Tier 3,Tier 3 (Private),Mechanical Engineering,7.05,1,Intermediate,Advanced,Intermediate,No,3,Not Placed,0.0
+STU0404,Male,24,Kolkata,Tier 1,Tier 1 (IIT/NIT/IIIT),Electronics & Comm.,7.87,1,Intermediate,Beginner,Advanced,Yes,2,Placed,14.62
+STU0405,Male,22,Dehradun,Tier 3,Tier 2 (State Govt.),Electrical Engineering,4.53,2,Beginner,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0406,Female,21,Nagpur,Tier 2,Tier 3 (Private),Data Science,8.14,0,Intermediate,Beginner,Intermediate,Yes,3,Placed,7.41
+STU0407,Female,22,Hyderabad,Tier 1,Tier 3 (Private),Information Technology,6.03,0,Beginner,Advanced,Intermediate,No,1,Not Placed,0.0
+STU0408,Male,21,Coimbatore,Tier 2,Tier 2 (State Govt.),Computer Science,6.26,0,Advanced,Intermediate,Advanced,Yes,2,Placed,12.13
+STU0409,Female,21,Guwahati,Tier 3,Tier 2 (State Govt.),Mechanical Engineering,6.73,1,Beginner,Beginner,Advanced,No,3,Not Placed,0.0
+STU0410,Male,21,Lucknow,Tier 2,Tier 3 (Private),Mechanical Engineering,7.51,2,Advanced,Beginner,Intermediate,Yes,3,Not Placed,0.0
+STU0411,Male,21,Mysuru,Tier 3,Tier 3 (Private),Computer Science,4.0,3,Intermediate,Intermediate,Beginner,Yes,3,Not Placed,0.0
+STU0412,Female,21,Hyderabad,Tier 1,Tier 3 (Private),Electrical Engineering,6.01,0,Beginner,Intermediate,Intermediate,Yes,2,Not Placed,0.0
+STU0413,Male,21,Visakhapatnam,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,8.72,0,Intermediate,Beginner,Advanced,Yes,4,Placed,4.87
+STU0414,Male,22,Chandigarh,Tier 2,Tier 2 (State Govt.),Information Technology,7.84,2,Advanced,Advanced,Intermediate,Yes,3,Not Placed,0.0
+STU0415,Female,21,Dehradun,Tier 3,Tier 3 (Private),Electrical Engineering,5.01,0,Advanced,Beginner,Advanced,No,1,Placed,5.45
+STU0416,Female,21,Hyderabad,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,9.45,0,Intermediate,Beginner,Intermediate,Yes,4,Placed,16.53
+STU0417,Female,22,Kolkata,Tier 1,Tier 2 (State Govt.),Mechanical Engineering,7.48,2,Intermediate,Intermediate,Beginner,Yes,3,Placed,4.6
+STU0418,Female,21,Lucknow,Tier 2,Tier 3 (Private),Data Science,5.62,4,Intermediate,Beginner,Advanced,No,2,Not Placed,0.0
+STU0419,Female,22,Jalandhar,Tier 3,Tier 3 (Private),Biotechnology,7.67,1,Intermediate,Intermediate,Intermediate,No,1,Placed,6.65
+STU0420,Female,21,Bangalore,Tier 1,Tier 3 (Private),Biotechnology,5.13,2,Intermediate,Beginner,Beginner,No,1,Not Placed,0.0
+STU0421,Male,22,Bhopal,Tier 2,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,8.48,0,Beginner,Intermediate,Intermediate,Yes,4,Placed,13.07
+STU0422,Male,21,Ahmedabad,Tier 2,Tier 3 (Private),AI & ML,4.0,3,Beginner,Advanced,Intermediate,No,2,Not Placed,0.0
+STU0423,Male,21,Kochi,Tier 2,Tier 1 (IIT/NIT/IIIT),Information Technology,8.0,0,Advanced,Advanced,Intermediate,Yes,3,Placed,18.16
+STU0424,Male,22,Ahmedabad,Tier 2,Tier 3 (Private),Mechanical Engineering,6.28,0,Intermediate,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0425,Female,24,Nagpur,Tier 2,Tier 1 (IIT/NIT/IIIT),Computer Science,8.49,0,Advanced,Advanced,Advanced,Yes,2,Placed,23.95
+STU0426,Male,22,Mumbai,Tier 1,Tier 3 (Private),AI & ML,5.02,0,Advanced,Intermediate,Intermediate,No,2,Not Placed,0.0
+STU0427,Male,21,Delhi,Tier 1,Tier 1 (IIT/NIT/IIIT),Data Science,8.01,0,Intermediate,Advanced,Advanced,Yes,3,Placed,24.36
+STU0428,Male,21,Ranchi,Tier 3,Tier 2 (State Govt.),Mechanical Engineering,7.03,2,Advanced,Intermediate,Intermediate,Yes,2,Placed,5.89
+STU0429,Male,22,Nagpur,Tier 2,Tier 3 (Private),Electrical Engineering,4.69,1,Intermediate,Beginner,Beginner,Yes,2,Not Placed,0.0
+STU0430,Male,22,Ahmedabad,Tier 2,Tier 3 (Private),Data Science,5.73,4,Advanced,Advanced,Advanced,No,2,Placed,3.28
+STU0431,Female,22,Nagpur,Tier 2,Tier 1 (IIT/NIT/IIIT),Electronics & Comm.,6.33,1,Beginner,Intermediate,Beginner,Yes,2,Placed,19.49
+STU0432,Female,23,Jaipur,Tier 2,Tier 3 (Private),Mechanical Engineering,7.88,0,Intermediate,Intermediate,Beginner,No,1,Not Placed,0.0
+STU0433,Male,22,Chandigarh,Tier 2,Tier 1 (IIT/NIT/IIIT),Computer Science,8.74,0,Intermediate,Advanced,Beginner,Yes,5,Placed,20.34
+STU0434,Male,21,Lucknow,Tier 2,Tier 1 (IIT/NIT/IIIT),Data Science,7.98,1,Intermediate,Advanced,Advanced,Yes,3,Placed,11.62
+STU0435,Male,22,Nagpur,Tier 2,Tier 1 (IIT/NIT/IIIT),Data Science,8.55,0,Advanced,Advanced,Intermediate,No,4,Placed,19.31
+STU0436,Male,23,Indore,Tier 2,Tier 3 (Private),AI & ML,4.0,7,Beginner,Intermediate,Beginner,No,3,Not Placed,0.0
+STU0437,Female,22,Bangalore,Tier 1,Tier 2 (State Govt.),Computer Science,7.89,1,Intermediate,Advanced,Intermediate,No,4,Placed,6.52
+STU0438,Male,24,Pune,Tier 1,Tier 3 (Private),Data Science,6.06,1,Beginner,Intermediate,Intermediate,Yes,2,Not Placed,0.0
+STU0439,Female,22,Chandigarh,Tier 2,Tier 3 (Private),Chemical Engineering,5.0,0,Advanced,Beginner,Intermediate,Yes,2,Placed,2.0
+STU0440,Male,22,Pune,Tier 1,Tier 3 (Private),Data Science,6.72,3,Intermediate,Intermediate,Intermediate,No,3,Placed,6.49
+STU0441,Male,21,Mumbai,Tier 1,Tier 2 (State Govt.),Chemical Engineering,5.77,3,Beginner,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0442,Male,23,Mysuru,Tier 3,Tier 2 (State Govt.),Electronics & Comm.,6.61,1,Intermediate,Advanced,Intermediate,No,1,Not Placed,0.0
+STU0443,Male,24,Bhopal,Tier 2,Tier 3 (Private),Computer Science,4.45,2,Intermediate,Intermediate,Intermediate,No,1,Placed,3.07
+STU0444,Female,23,Kochi,Tier 2,Tier 3 (Private),Computer Science,8.06,0,Advanced,Advanced,Advanced,No,5,Placed,6.81
+STU0445,Female,21,Mumbai,Tier 1,Tier 2 (State Govt.),Computer Science,7.62,0,Intermediate,Intermediate,Intermediate,Yes,5,Placed,6.05
+STU0446,Female,24,Hyderabad,Tier 1,Tier 2 (State Govt.),Computer Science,6.26,1,Advanced,Intermediate,Beginner,No,2,Placed,7.12
+STU0447,Female,22,Pune,Tier 1,Tier 1 (IIT/NIT/IIIT),Computer Science,7.54,0,Advanced,Advanced,Intermediate,Yes,5,Placed,10.21
+STU0448,Female,22,Chennai,Tier 1,Tier 2 (State Govt.),Electronics & Comm.,7.51,0,Advanced,Intermediate,Intermediate,Yes,2,Placed,13.88
+STU0449,Male,21,Jalandhar,Tier 3,Tier 3 (Private),Data Science,6.69,1,Advanced,Intermediate,Intermediate,Yes,2,Placed,3.71
+STU0450,Male,21,Chennai,Tier 1,Tier 2 (State Govt.),Computer Science,6.41,1,Advanced,Intermediate,Intermediate,Yes,3,Placed,8.88
+STU0451,Male,21,Lucknow,Tier 2,Tier 1 (IIT/NIT/IIIT),Electrical Engineering,7.91,1,Advanced,Intermediate,Advanced,Yes,1,Placed,11.3
+STU0452,Male,21,Indore,Tier 2,Tier 2 (State Govt.),Civil Engineering,9.31,0,Advanced,Advanced,Intermediate,Yes,2,Placed,11.57
+STU0453,Male,21,Pune,Tier 1,Tier 3 (Private),AI & ML,4.37,3,Advanced,Advanced,Advanced,No,1,Not Placed,0.0
+STU0454,Male,22,Ranchi,Tier 3,Tier 3 (Private),Electronics & Comm.,6.66,0,Beginner,Intermediate,Intermediate,No,2,Placed,2.0
+STU0455,Male,22,Mysuru,Tier 3,Tier 2 (State Govt.),Electronics & Comm.,6.64,0,Beginner,Advanced,Intermediate,Yes,3,Not Placed,0.0
+STU0456,Male,21,Chennai,Tier 1,Tier 3 (Private),AI & ML,7.31,1,Advanced,Advanced,Beginner,Yes,3,Placed,9.67
+STU0457,Female,21,Kolkata,Tier 1,Tier 3 (Private),Information Technology,6.56,0,Intermediate,Intermediate,Advanced,Yes,3,Placed,5.35
+STU0458,Female,22,Indore,Tier 2,Tier 3 (Private),Mechanical Engineering,8.06,0,Advanced,Beginner,Advanced,No,2,Placed,5.6
+STU0459,Male,22,Jaipur,Tier 2,Tier 3 (Private),AI & ML,7.15,3,Intermediate,Advanced,Intermediate,Yes,2,Placed,2.0
+STU0460,Female,24,Ranchi,Tier 3,Tier 3 (Private),Civil Engineering,8.28,0,Beginner,Beginner,Intermediate,Yes,3,Placed,2.16
+STU0461,Male,22,Hyderabad,Tier 1,Tier 3 (Private),Civil Engineering,4.68,5,Beginner,Beginner,Advanced,No,1,Not Placed,0.0
+STU0462,Male,21,Varanasi,Tier 3,Tier 2 (State Govt.),Computer Science,7.37,1,Advanced,Advanced,Advanced,Yes,3,Placed,6.29
+STU0463,Male,22,Kochi,Tier 2,Tier 3 (Private),AI & ML,4.46,3,Beginner,Intermediate,Intermediate,No,3,Not Placed,0.0
+STU0464,Male,22,Nagpur,Tier 2,Tier 3 (Private),Data Science,5.34,2,Advanced,Intermediate,Intermediate,Yes,3,Not Placed,0.0
+STU0465,Male,23,Pune,Tier 1,Tier 3 (Private),Civil Engineering,6.42,2,Advanced,Intermediate,Advanced,Yes,2,Not Placed,0.0
+STU0466,Female,24,Kolkata,Tier 1,Tier 3 (Private),Civil Engineering,4.85,3,Beginner,Beginner,Intermediate,No,1,Not Placed,0.0
+STU0467,Male,22,Chennai,Tier 1,Tier 3 (Private),Computer Science,6.87,0,Advanced,Beginner,Beginner,No,2,Placed,3.92
+STU0468,Male,23,Jaipur,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,5.99,0,Intermediate,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0469,Female,21,Pune,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,9.87,0,Intermediate,Advanced,Advanced,Yes,4,Placed,9.57
+STU0470,Female,21,Delhi,Tier 1,Tier 3 (Private),AI & ML,6.94,0,Intermediate,Beginner,Advanced,Yes,3,Placed,5.21
+STU0471,Female,23,Hyderabad,Tier 1,Tier 2 (State Govt.),Electrical Engineering,6.11,1,Advanced,Intermediate,Advanced,No,1,Placed,2.1
+STU0472,Male,23,Pune,Tier 1,Tier 2 (State Govt.),Civil Engineering,7.84,3,Beginner,Beginner,Advanced,No,3,Placed,9.97
+STU0473,Male,21,Ahmedabad,Tier 2,Tier 3 (Private),Data Science,4.0,3,Advanced,Advanced,Beginner,Yes,2,Not Placed,0.0
+STU0474,Male,23,Bangalore,Tier 1,Tier 2 (State Govt.),Information Technology,7.05,2,Intermediate,Advanced,Advanced,Yes,4,Not Placed,0.0
+STU0475,Male,22,Kolkata,Tier 1,Tier 2 (State Govt.),Information Technology,6.97,0,Intermediate,Intermediate,Advanced,No,4,Placed,4.96
+STU0476,Female,23,Bhopal,Tier 2,Tier 2 (State Govt.),Computer Science,6.38,2,Advanced,Advanced,Intermediate,No,2,Placed,9.15
+STU0477,Male,22,Hyderabad,Tier 1,Tier 3 (Private),Civil Engineering,6.03,3,Advanced,Beginner,Advanced,No,1,Placed,3.2
+STU0478,Male,22,Guwahati,Tier 3,Tier 2 (State Govt.),Computer Science,7.8,2,Intermediate,Advanced,Beginner,Yes,6,Placed,9.33
+STU0479,Male,23,Raipur,Tier 3,Tier 3 (Private),Information Technology,6.24,3,Intermediate,Intermediate,Advanced,No,2,Not Placed,0.0
+STU0480,Male,23,Indore,Tier 2,Tier 2 (State Govt.),Mechanical Engineering,8.99,0,Intermediate,Intermediate,Advanced,No,4,Placed,5.19
+STU0481,Female,22,Kochi,Tier 2,Tier 2 (State Govt.),Biotechnology,7.35,1,Beginner,Advanced,Advanced,No,1,Placed,8.75
+STU0482,Male,24,Delhi,Tier 1,Tier 2 (State Govt.),Computer Science,6.76,1,Advanced,Intermediate,Beginner,Yes,5,Placed,5.4
+STU0483,Male,22,Kolkata,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,7.53,3,Beginner,Beginner,Intermediate,Yes,3,Placed,15.32
+STU0484,Male,21,Kochi,Tier 2,Tier 3 (Private),Civil Engineering,7.86,3,Beginner,Beginner,Advanced,No,2,Not Placed,0.0
+STU0485,Male,22,Bangalore,Tier 1,Tier 2 (State Govt.),Mechanical Engineering,6.32,3,Intermediate,Beginner,Intermediate,No,1,Placed,8.2
+STU0486,Male,23,Mumbai,Tier 1,Tier 1 (IIT/NIT/IIIT),Electronics & Comm.,5.98,2,Advanced,Intermediate,Advanced,No,1,Not Placed,0.0
+STU0487,Male,21,Lucknow,Tier 2,Tier 3 (Private),Mechanical Engineering,6.69,0,Beginner,Beginner,Beginner,No,3,Not Placed,0.0
+STU0488,Female,23,Delhi,Tier 1,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,7.93,2,Beginner,Beginner,Intermediate,No,2,Placed,12.53
+STU0489,Male,22,Nagpur,Tier 2,Tier 2 (State Govt.),Information Technology,6.36,0,Advanced,Intermediate,Beginner,Yes,1,Placed,8.75
+STU0490,Male,23,Nagpur,Tier 2,Tier 1 (IIT/NIT/IIIT),Chemical Engineering,7.18,1,Intermediate,Advanced,Advanced,Yes,2,Placed,4.76
+STU0491,Male,24,Pune,Tier 1,Tier 3 (Private),Biotechnology,6.92,1,Beginner,Intermediate,Advanced,Yes,3,Placed,4.82
+STU0492,Female,22,Varanasi,Tier 3,Tier 1 (IIT/NIT/IIIT),Mechanical Engineering,8.4,0,Intermediate,Beginner,Intermediate,No,2,Placed,10.13
+STU0493,Male,21,Varanasi,Tier 3,Tier 2 (State Govt.),Electronics & Comm.,7.26,0,Intermediate,Intermediate,Advanced,Yes,4,Placed,3.01
+STU0494,Male,21,Varanasi,Tier 3,Tier 3 (Private),Electrical Engineering,5.13,1,Beginner,Advanced,Beginner,Yes,2,Not Placed,0.0
+STU0495,Male,21,Pune,Tier 1,Tier 3 (Private),Mechanical Engineering,5.12,4,Beginner,Advanced,Intermediate,No,1,Not Placed,0.0
+STU0496,Male,24,Hyderabad,Tier 1,Tier 2 (State Govt.),Computer Science,7.64,0,Advanced,Beginner,Intermediate,Yes,6,Placed,8.18
+STU0497,Female,23,Nagpur,Tier 2,Tier 2 (State Govt.),Electronics & Comm.,6.3,1,Intermediate,Intermediate,Intermediate,No,1,Placed,4.07
+STU0498,Male,22,Raipur,Tier 3,Tier 3 (Private),Information Technology,5.83,2,Advanced,Advanced,Intermediate,No,1,Placed,2.5
+STU0499,Male,21,Visakhapatnam,Tier 2,Tier 3 (Private),AI & ML,4.86,1,Intermediate,Advanced,Advanced,No,2,Not Placed,0.0
+STU0500,Male,21,Raipur,Tier 3,Tier 2 (State Govt.),Computer Science,5.03,1,Advanced,Beginner,Advanced,No,1,Not Placed,0.0
